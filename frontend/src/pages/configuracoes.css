@@ -1,0 +1,40 @@
+.cfg-acoes { display: flex; gap: 10px; }
+.cfg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; margin-bottom: 22px; }
+.cfg-bloco { margin-bottom: 22px; }
+.opcao { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-top: 6px; }
+.opcao b { display: block; font-size: 14px; margin-bottom: 4px; }
+.opcao small { display: block; line-height: 1.5; max-width: 380px; }
+
+.switch-ui { width: 46px; height: 26px; border-radius: 13px; background: #cfd3dc; position: relative; flex-shrink: 0; transition: background .15s; }
+.switch-ui i { position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .25); transition: transform .15s; }
+.switch-ui.on { background: var(--gold); }
+.switch-ui.on i { transform: translateX(20px); }
+
+.func-lista { display: flex; flex-direction: column; }
+.func-linha { display: grid; grid-template-columns: 150px 52px 70px 1fr; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.func-linha:last-child { border-bottom: 0; }
+.func-nome { font-weight: 600; font-size: 14px; }
+.func-status { font-size: 13px; color: #25533a; }
+.func-linha.fechado .func-status { color: var(--muted); }
+.func-horas { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+.func-horas select, .folga-form input { font: inherit; font-size: 14px; padding: 9px 10px; border: 1.5px solid #dfe2e8; border-radius: 8px; background: #fff; }
+.func-horas select:focus, .folga-form input:focus { border-color: var(--gold); outline: 0; }
+
+.folga-form { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 14px; }
+.folga-form label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; }
+.folga-form label.grow { flex: 1; min-width: 200px; }
+.folga-lista { list-style: none; padding: 0; }
+.folga-lista li { display: flex; align-items: center; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.folga-lista li span { color: var(--muted); flex: 1; }
+@media (max-width: 1000px) { .cfg-grid { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .func-linha { grid-template-columns: 1fr 52px 64px; } .func-horas { grid-column: 1 / -1; } }
+
+/* usado também no cadastro de barbeiro */
+.grupo { border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px 8px; margin: 0 0 18px; min-width: 0; }
+.grupo legend { font-size: 13px; font-weight: 700; padding: 0 8px; }
+.func-linha.enxuta { grid-template-columns: 130px 52px 1fr; padding: 8px 0; }
+.func-linha.enxuta .func-nome { font-size: 13px; }
+.checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px 16px; padding-bottom: 8px; }
+.check { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; }
+.check input { accent-color: var(--gold); width: 16px; height: 16px; }
+.field input:disabled { background: #f4f5f7; color: #7b8191; cursor: not-allowed; }

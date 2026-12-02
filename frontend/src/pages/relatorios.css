@@ -1,0 +1,19 @@
+.rel-acoes { display: flex; gap: 10px; flex-wrap: wrap; }
+.table.compacta td, .table.compacta th { padding: 12px 18px; }
+.table.compacta th.num, .table.compacta td.num { text-align: right; }
+.table.compacta .who .avatar { width: 32px; height: 32px; font-size: 11px; }
+.table.compacta .who b { display: inline; }
+.ocup { display: flex; align-items: center; gap: 10px; min-width: 120px; }
+.ocup .rank-bar { flex: 1; }
+.ocup span { font-size: 12px; font-weight: 700; width: 38px; text-align: right; }
+
+/* impressão: só o conteúdo do relatório */
+@media print {
+  .sidebar, .topbar, .no-print, .toast { display: none !important; }
+  .shell { display: block; }
+  .page { padding: 0; max-width: none; }
+  body { background: #fff; }
+  .card { box-shadow: none; border: 1px solid #e3e5ea; break-inside: avoid; }
+  .fin-grid, .fin-grid.dois { grid-template-columns: 1fr 1fr; }
+  .stats { grid-template-columns: repeat(4, 1fr); }
+}
