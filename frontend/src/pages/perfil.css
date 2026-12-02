@@ -1,0 +1,36 @@
+.perfil-hero { display: flex; align-items: center; gap: 32px; padding: 32px; margin-bottom: 22px; }
+.foto-wrap { position: relative; flex-shrink: 0; }
+.avatar.xl { width: 168px; height: 168px; font-size: 56px; box-shadow: 0 0 0 5px #fff, 0 0 0 6px var(--line); }
+.avatar.lg { width: 112px; height: 112px; font-size: 38px; }
+.foto-btn { position: absolute; right: 4px; bottom: 6px; width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1.5px solid #dfe2e8; display: grid; place-items: center; color: var(--gold-d); box-shadow: 0 2px 8px rgba(20, 25, 40, .15); }
+.foto-btn:hover { background: var(--gold-soft); border-color: var(--gold); }
+.perfil-info { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.perfil-info .title { font-size: 30px; }
+.perfil-info .status { margin-top: 6px; }
+.perfil-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+.perfil-col { display: flex; flex-direction: column; gap: 22px; }
+.perfil-grid .panel-head h2, .seg-linha h2 { font-size: 17px; }
+.info-list { margin: 0; }
+.info-list div { display: flex; flex-direction: column; gap: 3px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.info-list div:last-child { border-bottom: 0; }
+.info-list dt { font-size: 12px; color: var(--muted); }
+.info-list dd { margin: 0; font-size: 15px; font-weight: 600; overflow-wrap: anywhere; }
+.info-list .vazio { color: var(--muted); font-weight: 400; }
+.seg-linha { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.seg-linha b { display: block; font-size: 14px; }
+.pontos { letter-spacing: 3px; color: var(--muted); font-size: 14px; }
+.dica { display: block; margin: -6px 0 14px; }
+.foto-edit { display: flex; align-items: center; gap: 22px; margin-bottom: 22px; }
+.foto-acoes { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.foto-acoes small { max-width: 240px; line-height: 1.4; }
+.foto-acoes .link-danger { padding-left: 0; }
+.user-link { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; padding: 6px; margin: -6px; border-radius: 10px; color: inherit; }
+.user-link:hover, .user-link.active { background: var(--navy-2); }
+.user-link > div { min-width: 0; }
+.user-link strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+a.avatar { text-decoration: none; }
+@media (max-width: 900px) {
+  .perfil-hero { flex-direction: column; text-align: center; padding: 26px 20px; }
+  .perfil-info { align-items: center; }
+  .perfil-grid { grid-template-columns: 1fr; }
+}

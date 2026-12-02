@@ -1,0 +1,24 @@
+.toolbar { display: flex; gap: 12px; padding: 16px 24px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.search-box { flex: 1; min-width: 220px; display: flex; align-items: center; gap: 10px; border: 1.5px solid #dfe2e8; border-radius: 8px; padding: 0 12px; background: #fff; color: #8a90a0; }
+.search-box:focus-within { border-color: var(--gold); }
+.search-box input { border: 0; outline: 0; font: inherit; font-size: 14px; padding: 11px 0; width: 100%; background: transparent; color: var(--text); }
+.toolbar select { font: inherit; font-size: 14px; padding: 10px 12px; border: 1.5px solid #dfe2e8; border-radius: 8px; background: #fff; }
+.who { display: flex; align-items: center; gap: 12px; }
+.who .avatar { width: 38px; height: 38px; }
+.who b, .who small { display: block; }
+.you { font-size: 11px; color: var(--gold-d); font-weight: 600; margin-left: 6px; }
+.table tr.inactive td:not(:last-child) { opacity: .55; }
+.field-hint { font-size: 12px; font-weight: 400; color: var(--muted); }
+
+/* seletores de ícone e cor (modais de serviço e barbeiro) */
+.field select { font: inherit; font-weight: 400; font-size: 14px; padding: 13px 12px; border: 1.5px solid #dfe2e8; border-radius: 8px; background: #fff; width: 100%; }
+.field select:focus { border-color: var(--gold); outline: 0; box-shadow: 0 0 0 3px rgba(192, 138, 46, .18); }
+.pick-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+.pick { width: 44px; height: 44px; border: 1.5px solid #dfe2e8; border-radius: 10px; display: grid; place-items: center; color: #555; }
+.pick:hover { border-color: #e2cfa6; }
+.pick.sel { border-color: var(--gold); background: #fdf9f1; color: var(--gold-d); }
+.pick-sep { width: 1px; height: 28px; background: var(--line); margin: 0 4px; }
+.swatch { width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; outline: 1.5px solid #dfe2e8; outline-offset: 2px; }
+.swatch.gold { background: var(--gold); } .swatch.green { background: var(--green); } .swatch.purple { background: var(--purple); }
+.swatch.sel { outline-color: var(--text); }
+.preview { margin-left: auto; }

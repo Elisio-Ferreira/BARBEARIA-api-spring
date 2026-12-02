@@ -1,0 +1,30 @@
+.fin-bar { display: flex; align-items: center; gap: 14px; padding: 14px 18px; flex-wrap: wrap; margin-bottom: 18px; }
+.chips-periodo { display: flex; gap: 8px; flex-wrap: wrap; }
+.chips-periodo button { padding: 9px 16px; border: 1.5px solid #dfe2e8; border-radius: 20px; font-size: 13px; font-weight: 600; background: #fff; }
+.chips-periodo button:hover { border-color: #e2cfa6; }
+.chips-periodo button.on { background: var(--gold); border-color: var(--gold); color: #fff; }
+.datas { display: flex; gap: 12px; }
+.datas label { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+.datas input { font: inherit; font-weight: 400; font-size: 13px; padding: 8px 10px; border: 1.5px solid #dfe2e8; border-radius: 8px; }
+.fin-periodo { margin-left: auto; font-weight: 700; font-size: 14px; color: #5a6072; }
+.fin-loading { opacity: .55; transition: opacity .15s; }
+.fin-stats { margin-bottom: 22px; }
+.neg { color: #b3261e; }
+.fin-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 22px; margin-bottom: 22px; align-items: start; }
+.fin-grid.dois { grid-template-columns: 1fr 1fr; }
+.chart { width: 100%; height: auto; display: block; }
+.chart line { stroke: #eceef2; }
+.chart text { font-size: 11px; fill: #7b8191; }
+.chart .bar { fill: var(--gold); }
+.chart .hit { fill: transparent; }
+.chart .hit:hover { fill: rgba(192, 138, 46, .08); }
+.chart g:hover .bar { fill: var(--gold-d); }
+.rank { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+.rank-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 14px; }
+.rank-top .avatar { width: 32px; height: 32px; font-size: 11px; }
+.rank-val { margin-left: auto; font-weight: 800; }
+.rank-bar { height: 6px; background: #eceef2; border-radius: 4px; overflow: hidden; }
+.rank-bar i { display: block; height: 100%; background: var(--gold); border-radius: 4px; }
+.rank small { display: block; margin-top: 6px; }
+.table th.num, .table td.num { text-align: right; }
+@media (max-width: 1100px) { .fin-grid, .fin-grid.dois { grid-template-columns: 1fr; } .fin-periodo { margin-left: 0; width: 100%; } }

@@ -31,3 +31,15 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Front end ###
+frontend/node_modules/
+frontend/dist/
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs de falhas
+hs_err_pid*.log
