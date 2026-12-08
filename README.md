@@ -32,6 +32,55 @@ requisicoes.http             Colecao REST para testes
 README.md                    Este documento
 ```
 
+## Como clonar e rodar
+
+### No IntelliJ IDEA
+
+1. Abra **File > New > Project from Version Control**.
+2. Informe a URL:
+
+   ```text
+   https://github.com/Elisio-Ferreira/BARBEARIA-api-spring.git
+   ```
+
+3. Selecione a pasta local e faça o checkout da branch desejada:
+   - `main` para a versão integrada atual;
+   - `spring_av2` para a versão específica das correções do Card 09.
+4. Abra o projeto pela pasta raiz, onde estão `pom.xml`, `mvnw.cmd` e o diretório `backend`.
+5. Aguarde o IntelliJ importar o projeto Maven.
+6. Configure um banco PostgreSQL vazio e as variáveis descritas abaixo.
+7. Abra `backend/src/main/java/br/edu/faculdade/barbearia/BarbeariaApplication.java` e execute a classe `BarbeariaApplication`.
+
+Em **Run > Edit Configurations**, adicione em **Environment variables**:
+
+```text
+SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5432/barbearia?sslmode=disable
+SPRING_DATASOURCE_USERNAME=barbearia
+SPRING_DATASOURCE_PASSWORD=defina-sua-senha
+SPRING_SQL_INIT_MODE=always
+PORT=8080
+```
+
+No Windows, o mesmo projeto também pode ser executado pelo terminal:
+
+```powershell
+./mvnw.cmd spring-boot:run
+```
+
+No Linux ou macOS:
+
+```bash
+./mvnw spring-boot:run
+```
+
+Após iniciar, confirme:
+
+- API: `http://localhost:8080`
+- Swagger: `http://localhost:8080/swagger-ui.html`
+- Teste público rápido: `GET http://localhost:8080/servicos`
+
+Se o banco não existir ou as credenciais estiverem incorretas, a aplicação não iniciará. A inicialização SQL não substitui a criação do banco ou do usuário PostgreSQL.
+
 ## Configuração local com banco vazio
 
 ### 1. Criar um banco separado
